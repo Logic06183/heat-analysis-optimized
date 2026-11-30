@@ -33,6 +33,7 @@ bottom with no hidden state.
 | `08_utci_download.py` | SA16 | Downloads UTCI from the Copernicus Climate Data Store |
 | `09_utci_sensitivity.py` | SA16 | The screen repeated with UTCI |
 | `10_stage2_full_table.py` | Supplementary data file 1 | All 340 Stage 2 pairs with direction |
+| `11_haematocrit_attribution_range.py` | Results | Size of the 7-day temperature attribution for haematocrit |
 
 ## How to run
 

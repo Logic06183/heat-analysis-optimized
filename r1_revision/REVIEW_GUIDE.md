@@ -48,6 +48,11 @@ Column `r2_full` in the same file shows that overall R-squared is less stable: a
 exclusion it falls below 0.05 for heart rate, diastolic blood pressure, LDL cholesterol, waist-hip
 ratio and body fat percentage.
 
+Size of the haematocrit attribution (Results, "about -0.3 to +0.3 percentage points"): script
+`11_haematocrit_attribution_range.py`, output `r1_hct_attribution_range.json`, field
+`shap_lag7_percentage_points` (5th, 50th and 95th percentile: -0.308, 0.019, 0.318) over
+`n_visits` 13,598. This number was first produced by an uncommitted probe; script 11 replaces it.
+
 ## 2. Number of clusters (appendix SA13, table S11)
 
 Script `04_clustering_sensitivity.py`, output `r1_7bcfg_clustering.json`, list `k_comparison`
