@@ -13,7 +13,7 @@ r1_revision/
   REVIEW_GUIDE.md     number-by-number map from the paper to the code
   scripts/
     r1_common.py      shared steps, written once: load data, cross-validate, bootstrap, cluster, permute
-    01 ... 10         one script per analysis, numbered in the order the paper uses them
+    01 ... 11         one script per analysis, numbered in the order the paper uses them
   outputs/            aggregate results only (no participant-level rows)
 ```
 
