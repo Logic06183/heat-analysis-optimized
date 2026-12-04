@@ -54,7 +54,7 @@ COHORTS = [
     ("COV005",        2130, 32.88, 11.06,  45.02,   0.00, "Population (VIDA)"),
     ("ADVANCE",       1053, 32.46,  7.73,  59.16, 100.00, "ART (Ezintsha)"),
     ("MASC",          1009, 53.50,  5.99,  49.55,  19.72, "Ageing (DPHRU)"),
-    ("PEARLS",         600, 34.72,  7.85,  57.50, 100.00, "HIV treatment (WRHI)"),
+    ("WRHI 001",       600, 34.72,  7.85,  57.50, 100.00, "HIV treatment (WRHI)"),
     ("HCW cohort",     535, 39.05,  9.38,  82.43,   3.55, "Population (VIDA)"),
     ("Ezintsha 025",   487, 34.78, 10.10,  48.46,   2.87, "Population (Ezintsha)"),
     ("HPTN 082",       451, 20.84,  2.28, 100.00,   0.00, "Adolescent (SCHARP)"),
@@ -103,11 +103,12 @@ def build_figure():
             "Figure S5  |  Cohort descriptive summary across 14 Johannesburg studies",
             fontsize=10.0, fontweight="bold", ha="left", va="top",
         )
-    fig.text(
-        0.02, 0.957,
-        "Per-cohort sample size, age distribution, and sex × HIV mix for the prospective studies pooled in the primary analysis (ERA5-Land linkage).",
-        fontsize=7.0, color="#444444", ha="left", va="top",
-    )
+    if not ARTWORK_MODE:
+        fig.text(
+            0.02, 0.957,
+            "Per-cohort sample size, age distribution, and sex × HIV mix for the prospective studies pooled in the primary analysis (ERA5-Land linkage).",
+            fontsize=7.0, color="#444444", ha="left", va="top",
+        )
 
     outer = fig.add_gridspec(
         nrows=2, ncols=2,
@@ -221,7 +222,7 @@ def build_figure():
     LABEL_OFFSETS = {
         "Thol'Impilo":   ( +2.0, -7.5, "left",   "top"),
         "ADVANCE":    ( -5.0, -7.5, "right",  "top"),
-        "PEARLS":    (-15.0,  0.0, "right",  "center"),
+        "WRHI 001":  (-15.0,  0.0, "right",  "center"),
         "WRHI 052":    ( +4.0,  0.0, "left",   "center"),
         "WBS":   ( +4.0, -4.0, "left",   "top"),
         "OCTANE":    ( -2.0, +9.0, "right",  "bottom"),

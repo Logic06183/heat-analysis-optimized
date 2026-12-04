@@ -43,7 +43,7 @@ Viraemia (1,000 copies per mL or more): AUC 0.818 with temperature, 0.810 withou
 Leave one cohort out: script `03_incremental_r2_leave_one_cohort_out.py`, output
 `r1_stage1_loco.csv`, column `delta` by `biomarker` and `dropped`. The increment stays above zero
 after every exclusion for eight biomarkers. The two exceptions are creatinine (-0.031 without
-JHB_WRHI_001, the PEARLS cohort) and waist-hip ratio (-0.002; only two cohorts measured it).
+JHB_WRHI_001, the WRHI 001 cohort) and waist-hip ratio (-0.002; only two cohorts measured it).
 Column `r2_full` in the same file shows that overall R-squared is less stable: after at least one
 exclusion it falls below 0.05 for heart rate, diastolic blood pressure, LDL cholesterol, waist-hip
 ratio and body fat percentage.
